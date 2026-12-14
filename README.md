@@ -118,7 +118,7 @@ items
 
 A `list_overviews` view provides per-list item counts under the caller's RLS. Reordering is handled by `reorder_items(list_id, item_ids[])`.
 
-Migrations live in [`supabase/migrations`](./supabase/migrations).
+Migrations live in [`supabase/migrations`](./supabase/migrations). For a one-paste setup through the Supabase dashboard SQL editor, use [`supabase/hosted_setup.sql`](./supabase/hosted_setup.sql).
 
 ## Run locally
 

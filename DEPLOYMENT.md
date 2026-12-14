@@ -52,10 +52,12 @@ npx supabase db push
 
 You will be asked for the database password you chose when creating the project.
 
-If you cannot use the CLI, open **SQL Editor** in Supabase and run these files in order:
+If you cannot use the CLI, open **SQL Editor** in Supabase and run either:
 
-1. `supabase/migrations/20261214121000_init.sql`
-2. `supabase/migrations/20261214130000_fix_list_select_policy.sql`
+- the combined [`supabase/hosted_setup.sql`](./supabase/hosted_setup.sql) file, or
+- these files in order:
+  1. `supabase/migrations/20261214121000_init.sql`
+  2. `supabase/migrations/20261214130000_fix_list_select_policy.sql`
 
 ### 4. Create the local deployment env file
 
