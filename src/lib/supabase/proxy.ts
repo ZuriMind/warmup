@@ -9,11 +9,14 @@ const AUTH_PATHS = [
   "/forgot-password",
   "/reset-password",
 ];
+const PUBLIC_PATHS = ["/api/health"];
 const AUTH_CALLBACK_PREFIX = "/auth";
 
 function isAuthPath(pathname: string) {
   return (
-    AUTH_PATHS.includes(pathname) || pathname.startsWith(AUTH_CALLBACK_PREFIX)
+    AUTH_PATHS.includes(pathname) ||
+    PUBLIC_PATHS.includes(pathname) ||
+    pathname.startsWith(AUTH_CALLBACK_PREFIX)
   );
 }
 

@@ -4,7 +4,7 @@ A small, focused to-do list with private accounts, multiple lists, due dates, sh
 
 Built for the ZuriMind warm-up exercise: take a well-understood product from an empty repo to a live, public URL.
 
-- **Live app:** _add the Vercel URL after deployment_
+- **Live app:** https://warmup-two-mu.vercel.app
 - **Repository:** https://github.com/ZuriMind/warmup
 - **Deployment runbook:** [DEPLOYMENT.md](./DEPLOYMENT.md)
 - **Brief:** [Warm Up Exercise Brief_ To-Do List Web App.pdf](./Warm%20Up%20Exercise%20Brief_%20To-Do%20List%20Web%20App.pdf)
