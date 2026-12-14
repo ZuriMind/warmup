@@ -1,6 +1,27 @@
 # Deployment runbook
 
-The app is ready to deploy. Everything below uses free-tier services.
+## Current deployment
+
+| Item                 | Value                                                                                       |
+| -------------------- | ------------------------------------------------------------------------------------------- |
+| Live URL             | https://warmup-two-mu.vercel.app                                                            |
+| Repository           | https://github.com/ZuriMind/warmup                                                          |
+| Supabase project ref | `ntsgkkbrqbzdjyxrtkjx`                                                                      |
+| Supabase region      | `eu-west-1`                                                                                 |
+| Vercel project       | `onojaonoja2s-projects/warmup`                                                              |
+| Auth                 | Email signup enabled, email confirmation **off**, site URL and redirects configured         |
+| Database             | Migrations applied and recorded; demo users/data seeded                                     |
+| Verification         | Hosted RLS security suite passes, live signup/login/CRUD tested, `/api/health` returns `ok` |
+
+Future code changes can be shipped with:
+
+```bash
+npx vercel --prod
+```
+
+The Vercel project was created through the CLI and is not currently connected to GitHub for automatic deploys. Use Vercel project settings to connect `ZuriMind/warmup` if automatic deploys are preferred.
+
+The app is ready to deploy independently as well. Everything below uses free-tier services.
 
 ## What is still needed
 
