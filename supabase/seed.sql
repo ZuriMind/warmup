@@ -1,0 +1,2 @@
+-- Demo data is created by scripts/seed-demo.mjs because it needs Supabase's
+-- admin API to create auth users. This file intentionally contains no rows.
